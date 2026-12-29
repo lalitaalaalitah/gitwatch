@@ -1,0 +1,11 @@
+[project]
+name = "smart-gitwatch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gitpython>=3.1.50",
+    "litellm>=1.90.0",
+    "watchdog>=6.0.0",
+]
